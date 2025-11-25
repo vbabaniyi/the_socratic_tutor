@@ -1,0 +1,8 @@
+{
+  "name": "The Socratic Tutor",
+  "description": "An AI tutor that uses the Socratic method to guide students to answers without giving them away. Deploys easily on Vercel or Netlify.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
